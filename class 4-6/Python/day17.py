@@ -4,12 +4,12 @@ class animal:
         print("animal makes sound")
         
 class dog (animal):
-    def sound():
+    def sound(self):
         print("dog barks")
         
         
 a = dog()
-d.sound()
+a.sound()
 
 class Payment(ABC):
     @abstractmethod
